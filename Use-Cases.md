@@ -13,7 +13,7 @@ This is more than just the company name. Additional information includes:
 * how the candidate feels about the company (good fit? not likely?)
 
 ## Edit company entry
-Of course, things about the company and the candidate's relation to it may change. The can update information about it as the need arises.
+Of course, things about the company and the candidate's relation to it may change. They can update information about it as the need arises.
 
 ## Archive company entry
 When the job hunt hits an unfortunate end with a company (failed interview, decided not to pursue, etc.), the user can archive the company and it's related info. This means they can still see their interactions, but won't see it in their active progress view.
